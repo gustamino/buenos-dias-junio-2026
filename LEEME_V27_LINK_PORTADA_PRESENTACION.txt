@@ -1,0 +1,15 @@
+Corrección V27
+
+1. Se corrigió el enlace desde la portada de Buenos Días hacia la portada de Escuchar el corazón.
+   Ahora usa ruta relativa explícita:
+   ./escuchar-el-corazon/index.html
+
+2. Los enlaces desde cada día se mantienen por fecha:
+   ./escuchar-el-corazon/index.html?dia=12
+
+3. Se corrigió el texto de Presentación en la portada de Buenos Días:
+   “María nos enseña a mirar, confiar en Jesús y animarnos a dar un paso concreto.”
+
+4. Caché actualizada a v27.
+
+Después de subir a Cloudflare: hacer Purge Everything.

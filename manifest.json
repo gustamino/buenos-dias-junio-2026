@@ -1,0 +1,29 @@
+{
+  "name": "Buenos Días · Junio 2026",
+  "short_name": "Buenos Días",
+  "description": "Buenos Días de Junio 2026 · Sagrado Corazón · Don Bosco Río Grande",
+  "start_url": "./?v=15",
+  "display": "standalone",
+  "background_color": "#f0b560",
+  "theme_color": "#d47a2c",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "img/icon-192-v15.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "img/icon-512-v15.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "scope": "./",
+  "categories": [
+    "education",
+    "lifestyle"
+  ]
+}

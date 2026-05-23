@@ -1,0 +1,18 @@
+APPs integradas · V25 sin redirecciones
+
+Esta versión elimina el archivo _redirects porque en algunos despliegues de Cloudflare Workers/Pages puede provocar ERR_TOO_MANY_REDIRECTS.
+
+Estructura correcta al subir:
+- index.html debe quedar en la raíz.
+- La app emocional debe quedar en /escuchar-el-corazon/index.html
+- No subir la carpeta contenedora completa, sino el contenido interno.
+
+Prueba directa después de subir:
+1) https://TU-DOMINIO/
+2) https://TU-DOMINIO/escuchar-el-corazon/index.html
+3) https://TU-DOMINIO/escuchar-el-corazon/index.html?dia=12
+
+Si Cloudflare sigue mostrando una versión vieja:
+- Caching → Configuration → Purge Everything.
+- En el navegador, probar con ?v=25.
+- Si estaba instalada como app, desinstalar y reinstalar.

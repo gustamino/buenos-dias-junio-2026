@@ -1,0 +1,12 @@
+Se reemplazó la imagen de vista previa para WhatsApp y redes sociales por la imagen adjunta por Gustavo.
+
+Cambios:
+- Nuevo archivo: img/preview-whatsapp-v26.jpg
+- index.html principal actualizado
+- index.html de Escuchar el corazón ahora también tiene etiquetas OG/Twitter
+- service worker actualizado a la caché v26
+
+Después de subir a Cloudflare:
+1) Purge Everything
+2) Esperar un poco si WhatsApp mantiene caché
+3) Probar compartiendo el link de nuevo

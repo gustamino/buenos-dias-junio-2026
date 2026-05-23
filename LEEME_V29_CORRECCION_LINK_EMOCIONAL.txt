@@ -1,0 +1,20 @@
+CORRECCIÓN V29 · LINK A ESCUCHAR EL CORAZÓN
+
+Problema detectado:
+La ruta /escuchar-el-corazon/index.html no abría en Cloudflare Workers/Pages en la prueba publicada.
+
+Solución aplicada:
+- Se creó un archivo raíz: escuchar-corazon.html
+- Desde Buenos Días, la portada y cada día abren ahora: escuchar-corazon.html o escuchar-corazon.html?dia=XX
+- La carpeta escuchar-el-corazon queda como carpeta de recursos internos.
+- Se mantiene un index.html dentro de escuchar-el-corazon como fallback hacia ../escuchar-corazon.html, pero ya no se usa como enlace principal.
+
+Rutas para probar después de subir:
+/
+/escuchar-corazon.html
+/escuchar-corazon.html?dia=12
+
+Después de subir a Cloudflare:
+1) Purge Everything
+2) Probar con ?v=29
+3) Si está instalada como app, borrar y volver a instalar.

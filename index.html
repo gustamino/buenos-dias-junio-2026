@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#d47a2c" />
+  <meta name="description" content="Buenos Días de Junio 2026 · Sagrado Corazón · Colegio Don Bosco Río Grande" />
+  <link rel="canonical" href="https://buenosdias-junio-2026.gmahon.workers.dev/" />
+
+  <!-- Vista previa para WhatsApp, Facebook y redes sociales -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://buenosdias-junio-2026.gmahon.workers.dev/" />
+  <meta property="og:site_name" content="Colegio Don Bosco · Río Grande" />
+  <meta property="og:title" content="Buenos Días · Sagrado Corazón" />
+  <meta property="og:description" content="Junio 2026 · Una app pastoral juvenil para empezar cada jornada con Evangelio, corazón salesiano y un gesto concreto." />
+  <meta property="og:image" content="/img/preview-whatsapp-v26.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Buenos Días · Sagrado Corazón" />
+  <meta name="twitter:description" content="Junio 2026 · Colegio Don Bosco · Río Grande" />
+  <meta name="twitter:image" content="/img/preview-whatsapp-v26.jpg" />
+
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Buenos Días" />
+  <link rel="apple-touch-icon" href="img/icon-192-v15.png" />
+  <link rel="icon" type="image/png" href="img/icon-192-v15.png" />
+  <title>Buenos Días · Junio 2026 · Don Bosco Río Grande</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800;900&family=Fraunces:opsz,wght@9..144,700;9..144,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar" id="topbar">
+      <button class="icon-btn" id="backBtn" type="button" aria-label="Volver">←</button>
+      <div>
+        <p class="eyebrow" id="topEyebrow">Junio 2026</p>
+        <h1 id="topTitle">Buenos Días</h1>
+      </div>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Cambiar modo claro u oscuro">◐</button>
+    </header>
+
+    <main id="app" tabindex="-1"></main>
+
+    <nav class="bottom-nav" aria-label="Navegación principal">
+      <button data-route="home" class="nav-item active" type="button"><span>🏠</span><small>Inicio</small></button>
+      <button data-route="today" class="nav-item" type="button"><span>📍</span><small>Hoy</small></button>
+      <button data-route="days" class="nav-item" type="button"><span>📅</span><small>Mes</small></button>
+      <button data-route="favorites" class="nav-item" type="button"><span>⭐</span><small>Favoritos</small></button>
+      <button data-route="notes" class="nav-item" type="button"><span>📝</span><small>Notas</small></button>
+    </nav>
+  </div>
+
+  <div class="install-modal" id="installModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="installTitle">
+    <div class="install-card">
+      <button class="install-close" data-action="closeInstall" type="button" aria-label="Cerrar">×</button>
+      <div class="install-hero">📲</div>
+      <p class="eyebrow">Usarla como app</p>
+      <h2 id="installTitle">Llevala a tu pantalla de inicio</h2>
+      <p>Podés abrir estos Buenos Días como si fueran una app del celular, sin buscar el link cada mañana.</p>
+      <div class="install-steps">
+        <div><strong>Android / Chrome</strong><span>Tocá <b>Instalar ahora</b> o abrí el menú ⋮ y elegí <b>Agregar a pantalla de inicio</b>.</span></div>
+        <div><strong>iPhone / Safari</strong><span>Tocá <b>Compartir</b> y después <b>Agregar a pantalla de inicio</b>.</span></div>
+      </div>
+      <div class="install-actions">
+        <button class="btn primary" id="installNowBtn" data-action="installNow" type="button">📲 Instalar ahora</button>
+        <button class="btn soft" data-action="closeInstall" type="button">Después</button>
+        <button class="install-small" data-action="neverInstall" type="button">No volver a mostrar</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/dias-junio-2026.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

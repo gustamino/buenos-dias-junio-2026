@@ -1,0 +1,13 @@
+V30 - Canciones en Buenos Días
+
+Se incorporó una sección nueva en cada día de la app Buenos Días:
+
+🎵 Para profundizar con música
+
+Cada jornada incluye la canción indicada en la columna CANCION del PDF “Esquema general por semanas con columna CANCION”.
+El botón “Abrir en Spotify” abre el link correspondiente en una nueva pestaña.
+
+También se agregó el acceso “🎵 Música” en la Ruta del día.
+La caché interna quedó actualizada a: buenos-dias-junio-2026-v30-canciones
+
+Después de subir a Cloudflare, hacer Purge Everything.

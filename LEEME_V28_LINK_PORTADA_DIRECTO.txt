@@ -1,0 +1,13 @@
+Corrección V28
+
+El botón de la portada de Buenos Días “Escuchar el corazón” ahora es un enlace directo:
+
+escuchar-el-corazon/index.html
+
+No depende de JavaScript para navegar.
+
+Los botones de cada día también quedan como enlaces directos con parámetro ?dia=XX, por ejemplo:
+
+escuchar-el-corazon/index.html?dia=12
+
+Después de subir a Cloudflare, hacer Purge Everything y probar con ?v=28.

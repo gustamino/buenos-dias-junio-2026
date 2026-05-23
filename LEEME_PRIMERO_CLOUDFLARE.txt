@@ -1,0 +1,43 @@
+APPs integradas: Buenos Días + Escuchar el corazón · Junio 2026
+
+ESTE ZIP YA ESTÁ LISTO PARA CLOUDFLARE PAGES.
+
+CÓMO SUBIRLO:
+1. Descomprimir este ZIP.
+2. Entrar a la carpeta descomprimida.
+3. Subir a Cloudflare Pages EL CONTENIDO INTERNO, no la carpeta entera.
+
+En la raíz de Cloudflare deben quedar directamente estos archivos y carpetas:
+
+index.html
+css/
+js/
+img/
+manifest.json
+service-worker.js
+_headers
+_redirects
+escuchar-el-corazon/
+
+NAVEGACIÓN ENTRE APPS:
+- Buenos Días es la entrada principal: index.html
+- Escuchar el corazón está dentro de: escuchar-el-corazon/index.html
+- Desde Buenos Días se abre Escuchar el corazón con el mismo día: ./escuchar-el-corazon/index.html?dia=12
+- Desde Escuchar el corazón se vuelve a Buenos Días con el mismo día: ../index.html?dia=12
+
+PARA PROBAR EN LA COMPUTADORA ANTES DE SUBIR:
+1. Descomprimir.
+2. Abrir index.html.
+3. Clicar “Escuchar el corazón”.
+4. Debe abrir escuchar-el-corazon/index.html.
+5. Desde allí, “Volver a Buenos Días” debe regresar al mismo día.
+
+DESPUÉS DE SUBIR A CLOUDFLARE:
+1. Crear nueva implementación con Upload assets.
+2. Hacer Purge Everything.
+3. Abrir la URL con ?v=24 al final para evitar caché vieja.
+
+Ejemplo:
+https://tu-url.pages.dev/?v=24
+
+Si tenías instalada una versión anterior como app en el celular, conviene eliminarla y volver a instalarla.
